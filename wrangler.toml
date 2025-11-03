@@ -1,0 +1,5 @@
+name = "ts-calculator"
+compatibility_date = "2025-11-03"
+
+[assets]
+  directory = "./dist"

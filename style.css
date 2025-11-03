@@ -1,0 +1,100 @@
+:root {
+    --bg-color: #1e1e1e;
+    --calculator-bg: #2d2d2d;
+    --button-bg: #505050;
+    --operator-bg: #ff9f0a;
+    --text-color: #ffffff;
+    --previous-operand-color: rgba(255, 255, 255, 0.75);
+    --border-radius: 10px;
+    --shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calculator {
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    width: 400px;
+}
+
+.calculator-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1px;
+    background-color: #333;
+}
+
+.output {
+    grid-column: 1 / -1;
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: right;
+    font-size: 2.5rem;
+    color: var(--text-color);
+    min-height: 80px;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    color: var(--previous-operand-color);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.current-operand {
+    font-weight: 700;
+}
+
+button {
+    border: none;
+    padding: 20px;
+    font-size: 1.5rem;
+    background-color: var(--button-bg);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #606060;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.operator {
+    background-color: var(--operator-bg);
+}
+
+.operator:hover {
+    background-color: #ffb143;
+}
+
+.scientific {
+    background-color: #404040;
+    font-size: 1.2rem;
+}
+
+.scientific:hover {
+    background-color: #505050;
+}
+
+.span-two {
+    grid-column: span 2;
+}

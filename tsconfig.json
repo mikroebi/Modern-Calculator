@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                  /* Compile to modern JavaScript */
+    "module": "ESNext",                  /* Use modern module system */
+    "strict": true,                      /* Enable all strict type-checking options */
+    "esModuleInterop": true,             /* Emit extra JS to ease CommonJS/ESM interop */
+    "skipLibCheck": true,                /* Skip type checking of declaration files */
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./",                      /* Output directory for compiled files */
+    "sourceMap": true                    /* Generate source maps for debugging */
+  },
+  "include": ["code.ts"]                 /* Only compile the code.ts file */
+}
